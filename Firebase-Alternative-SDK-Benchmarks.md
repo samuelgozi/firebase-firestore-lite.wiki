@@ -39,7 +39,7 @@ In the second we have the alternative SDKs:
 
 Everything was bundled with `parcel-bundler` which has a leaner output than Webpack. No special settings, all code was minified. The code was loaded from a local server by using `http-serve`.
 
-The times written are specific main bundle script evaluation times, not the whole page. No code was run other than importing the libs specified in order to make the results as accurate as possible.
+The times written below are specific main bundle script evaluation times, not the whole page. No code was run other than importing the libs specified in order to make the results as accurate as possible. And 3 warm-up rounds were made.
 
 ### Chrome v80 on a Macbook Pro, Quad-Core Intel Core i5 2.4GHz.
 
