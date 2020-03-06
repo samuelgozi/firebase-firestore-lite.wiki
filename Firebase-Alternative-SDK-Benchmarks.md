@@ -1,5 +1,3 @@
-# Performance benchmarks
-
 As requested by many, here are the methods I use to benchmark the performance of the libraries.
 
 The benchmarks focus on Loading times, and evaluation times(parsing/compiling). Runtime performance is also much better on the alternative libraries, but in general runtime performance is not an issue in this kind of libraries because they only perform operations once in a while, usually when the user performs an explicit request of new data.
