@@ -45,8 +45,8 @@ The times written below are specific main bundle script evaluation times, not th
 
 | Try #       | Alternative SDK | Official SDK |
 | ----------- | --------------- | ------------ |
-| #2          | 0.50ms          | 9.17ms       |
-| #1          | 0.59ms          | 8.46ms       |
+| #1          | 0.50ms          | 9.17ms       |
+| #2          | 0.59ms          | 8.46ms       |
 | #3          | 0.56ms          | 8.88ms       |
 | #4          | 0.50ms          | 8.94ms       |
 | #5          | 0.57ms          | 9.51ms       |
@@ -63,8 +63,8 @@ The alternative SDK is in average 93% faster than the official one on this test.
 
 | Try #       | Alternative SDK | Official SDK |
 | ----------- | --------------- | ------------ |
-| #2          | 4.134ms         | 62.33ms      |
-| #1          | 4.138ms         | 69.65ms      |
+| #1          | 4.134ms         | 62.33ms      |
+| #2          | 4.138ms         | 69.65ms      |
 | #3          | 4.098ms         | 45.69ms      |
 | #4          | 4.320ms         | 41.63ms      |
 | #5          | 5.358ms         | 42.46ms      |
