@@ -1,4 +1,4 @@
-## Properties
+## Members
 
 <dl>
 <dt><a href="#parent">parent</a> ⇒ <code>Reference</code></dt>
@@ -12,7 +12,7 @@
 </dd>
 </dl>
 
-## Methods
+## Functions
 
 <dl>
 <dt><a href="#child">child()</a> ⇒ <code>Reference</code></dt>
