@@ -1,14 +1,20 @@
-## Methods
+## Functions
 
 <dl>
 <dt><a href="#isFilter">isFilter(filter)</a> ⇒ <code>boolean</code></dt>
 <dd><p>Checks if a value is a valid filter array.</p>
+</dd>
+<dt><a href="#from">from()</a></dt>
+<dd><p>Adds a collection to query.</p>
 </dd>
 </dl>
 
 ## Typedefs
 
 <dl>
+<dt><a href="#FromOption">FromOption</a> : <code>Object</code></dt>
+<dd><p>Allowed types for the &quot;from&quot; option.</p>
+</dd>
 <dt><a href="#FilterOption">FilterOption</a> : <code>array</code></dt>
 <dd><p>Options object for a Query class.</p>
 </dd>
@@ -34,6 +40,39 @@ Checks if a value is a valid filter array.
 | Param | Type | Description |
 | --- | --- | --- |
 | filter | <code>\*</code> | A the value to check |
+
+<a name="from"></a>
+
+## from()
+Adds a collection to query.
+
+**Kind**: global function
+<a name="FromOption"></a>
+
+## FromOption : <code>Object</code>
+Allowed types for the "from" option.
+
+**Kind**: global typedef
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| collection | <code>Reference</code> | the collection reference. |
+| allDescendants | <code>boolean</code> | whether to make a compound query or not. |
+
+<a name="FilterOption"></a>
+
+## FilterOption : <code>array</code>
+Options object for a Query class.
+
+**Kind**: global typedef
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| 0 | <code>string</code> | property name |
+| 1 | <code>string</code> | operator |
+| 2 | <code>string</code> | value to compare |
 
 <a name="OrderOption"></a>
 
